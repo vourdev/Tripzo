@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Tripzo - Find The Perfect Place For You</title>
+    <meta name="description"
+        content="Discover and book amazing tours, travel packages, and destinations with Tripzo. Your perfect journey awaits.">
+    <meta name="keywords" content="Tripzo, travel, tour, booking, vacation, holiday, destinations, travel agency">
+
+    <!-- Open Graph Meta Tags (for social media sharing) -->
+    <meta property="og:title" content="Tripzo - Find The Perfect Place For You">
+    <meta property="og:description" content="Discover and book amazing tours and travel packages with Tripzo.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.tripzo.com/">
+    <meta property="og:image" content="https://www.tripzo.com/assets/images/social-preview.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tripzo - Find The Perfect Place For You">
+    <meta name="twitter:description" content="Discover and book amazing tours and travel packages with Tripzo.">
+    <meta name="twitter:image" content="https://www.tripzo.com/assets/images/social-preview.jpg">
+
+    <!-- Google Fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Remix Icon CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.min.css" rel="stylesheet" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ======== HERO + NAV SECTION [START] ======== -->
+    <header class="hero-section" id="home">
+
+        <!-- Background Video -->
+        <video class="hero-video" autoplay loop muted playsinline preload="metadata" aria-hidden="true">
+            <source src="assets/images/hero-video.mp4" type="video/mp4">
+        </video>
+
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="container nav-container">
+                <a class="nav-logo" href="index.html">Tripzo</a>
+
+                <ul class="nav-menu-desktop">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#places" class="nav-link">Places</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li class="nav-item"><a href="#app" class="nav-link">Mobile App</a></li>
+                </ul>
+
+                <a href="#contact" class="nav-button cta-button">Contact Us</a>
+
+                <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="nav-backdrop" hidden></div>
+        <div class="nav-menu-mobile" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
+            <button class="close-menu-icon" type="button" aria-label="Close menu">
+                <i class="ri-close-line"></i>
+            </button>
+            <ul>
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#places" class="nav-link">Places</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+                <li class="nav-item"><a href="#app" class="nav-link">Mobile App</a></li>
+            </ul>
+            <a href="#contact" class="nav-button cta-button nav-link">Contact Us</a>
+        </div>
+
+        <div class="hero-content">
+            <h1>FIND THE<br>PERFECT PLACE<br>FOR YOU</h1>
+            <p>Discover and find your dream place and make it the best for you</p>
+        </div>
+
+        <div class="container booking-form-container">
+            <form action="#places" class="booking-form" id="booking-form">
+                <div class="form-group">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" name="location" placeholder="Where are you going?"
+                        autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label for="check-in">Check In</label>
+                    <input type="text" id="check-in" name="check-in" placeholder="Add check in date"
+                        data-date-input>
+                </div>
+                <div class="form-group">
+                    <label for="check-out">Check Out</label>
+                    <input type="text" id="check-out" name="check-out" placeholder="Add check out date"
+                        data-date-input>
+                </div>
+                <div class="form-group">
+                    <label for="traveler">Traveler</label>
+                    <input type="number" id="traveler" name="traveler" placeholder="How many are traveling?"
+                        min="1" inputmode="numeric">
+                </div>
+                <button type="submit" class="form-submit-btn" aria-label="Search">
+                    <i class="ri-search-line"></i>
+                    <span class="form-submit-label">Search</span>
+                </button>
+            </form>
+        </div>
+
+        <!-- Place Info -->
+        <div class="container hero-bottom-info">
+            <div class="bottom-info-left">
+                <h2>Ladakh</h2>
+                <p>A land of high passes, crystal-clear lakes, and vast barren valleys.
+                    <br>Discover the magic of the 'Moonland' with us.
+                </p>
+            </div>
+            <div class="bottom-info-right">
+                <a href="#main-content" class="scroll-down">
+                    <i class="ri-arrow-down-line"></i>
+                    <span>Scroll <br> Down</span>
+                </a>
+            </div>
+        </div>
+
+    </header>
+    <!-- ======== HERO + NAV SECTION [END] ======== -->
+
+
+    <main id="main-content">
+        <!-- ======== POPULAR SECTION [START] ======== -->
+        <section class="section popular-section" id="about">
+            <div class="container">
+
+                <div class="popular-header">
+                    <div class="popular-header-text">
+                        <h2 class="section-title">THE JOURNEY THAT LIVES<br>IN THE HEART</h2>
+                        <p class="section-text">Though the moments may pass and the days may change, the memories we
+                            create stay with us etched in our hearts, shaping who we are and reminding us of the beauty
+                            we've lived through.</p>
+                    </div>
+                    <div class="popular-header-button">
+                        <a href="#places" class="btn">Explore</a>
+                    </div>
+                </div>
+
+                <div class="popular-grid collapsed" id="popular-grid">
+
+                    <a href="destination.html?place=kashmir" class="popular-card" data-place="kashmir">
+                        <img src="assets/images/kashmir.jpg" alt="Wooden house beneath pine-covered mountains in Kashmir"
+                            class="card-img" loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="popular-card-content card-overlay">
+                            <h3>KASHMIR</h3>
+                            <p>Experience the 'Paradise on Earth' with its serene lakes, lush valleys, and snow-capped
+                                peaks. A timeless beauty that captivates every visitor.</p>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=manali" class="popular-card" data-place="manali">
+                        <img src="assets/images/manali.jpg" alt="Manali town in a Himalayan valley"
+                            class="card-img" loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="popular-card-content card-overlay">
+                            <h3>MANALI</h3>
+                            <p>Discover adventure in the Himalayan gateway, from snowy peaks and paragliding thrills to
+                                the serene beauty of the Beas River valleys.</p>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=ooty" class="popular-card" data-place="ooty">
+                        <img src="assets/images/ooty.jpg" alt="Misty Nilgiri hills and tea estates in Ooty"
+                            class="card-img" loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="popular-card-content card-overlay">
+                            <h3>OOTY</h3>
+                            <p>Ride the iconic toy train through misty Nilgiri hills, explore sprawling tea estates, and
+                                enjoy the serene beauty of the 'Queen of Hill Stations'.</p>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=puducherry" class="popular-card" data-place="puducherry">
+                        <img src="assets/images/puducherry.jpg" alt="Rocky seafront promenade in Puducherry"
+                            class="card-img" loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="popular-card-content card-overlay">
+                            <h3>PUDUCHERRY</h3>
+                            <p>Find a unique touch of French colonial charm, stroll along serene beaches, and discover
+                                spiritual havens like Auroville.</p>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=tokyo" class="popular-card" data-place="tokyo">
+                        <img src="assets/images/tokyo.jpg" alt="Tokyo city streets" class="card-img" loading="lazy"
+                            decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="popular-card-content card-overlay">
+                            <h3>TOKYO</h3>
+                            <p>From ancient temples to neon-lit skyscrapers, Tokyo is a city of endless discovery.</p>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=bali" class="popular-card" data-place="bali">
+                        <img src="assets/images/bali.jpg" alt="Lakeside temple in Bali" class="card-img" loading="lazy"
+                            decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="popular-card-content card-overlay">
+                            <h3>BALI</h3>
+                            <p>The Island of Gods, offering lush jungles, iconic rice paddies, and stunning beaches.</p>
+                        </div>
+                    </a>
+
+                </div>
+
+                <div class="section-actions popular-show-more">
+                    <button type="button" class="btn" id="show-more-btn" aria-controls="popular-grid"
+                        aria-expanded="false">Show More</button>
+                </div>
+            </div>
+        </section>
+        <!-- ======== POPULAR SECTION [END] ======== -->
+
+        <!-- ======== PLACES SECTION [START] ======== -->
+        <section class="section places-section" id="places">
+            <div class="container">
+
+                <div class="section-header places-header">
+                    <h2 class="section-title">YOU PICK THE PLACE,<br>WE PLAN THE JOURNEY</h2>
+                    <p class="section-text">Whether you're dreaming of tropical beaches, snowy peaks, or vibrant city
+                        streets, we turn your travel ideas into seamless, unforgettable experiences. Let us handle the
+                        details.</p>
+                </div>
+
+                <div class="places-filters">
+                    <div class="filter-buttons-wrapper">
+                        <div class="filter-buttons" role="group" aria-label="Filter places by country">
+                            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+                            <button type="button" class="filter-btn" data-filter="india" aria-pressed="false">India</button>
+                            <button type="button" class="filter-btn" data-filter="indonesia" aria-pressed="false">Indonesia</button>
+                            <button type="button" class="filter-btn" data-filter="australia" aria-pressed="false">Australia</button>
+                            <button type="button" class="filter-btn" data-filter="japan" aria-pressed="false">Japan</button>
+                            <button type="button" class="filter-btn" data-filter="china" aria-pressed="false">China</button>
+                            <button type="button" class="filter-btn" data-filter="germany" aria-pressed="false">Germany</button>
+                            <button type="button" class="filter-btn" data-filter="uk" aria-pressed="false">United Kingdom</button>
+                            <button type="button" class="filter-btn" data-filter="uae" aria-pressed="false">UAE (Dubai)</button>
+                            <button type="button" class="filter-btn" data-filter="russia" aria-pressed="false">Russia</button>
+                            <button type="button" class="filter-btn" data-filter="usa" aria-pressed="false">USA</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="search-bar-container">
+                    <form class="places-search" role="search" id="places-search">
+                        <i class="ri-search-line" aria-hidden="true"></i>
+                        <label for="places-search-input" class="visually-hidden">Search by country or city name</label>
+                        <input type="search" id="places-search-input" placeholder="Search by country or city name..."
+                            autocomplete="off">
+                    </form>
+                </div>
+
+                <div class="places-grid collapsed" id="places-grid" aria-live="polite">
+
+                    <a href="destination.html?place=bali" class="place-card" data-category="indonesia"
+                        data-place="bali">
+                        <img src="assets/images/bali.jpg" alt="Lakeside temple in Bali" class="card-img" loading="lazy"
+                            decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="place-card-content card-overlay">
+                            <span>Indonesia</span>
+                            <h3>Bali</h3>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=berlin" class="place-card" data-category="germany"
+                        data-place="berlin">
+                        <img src="assets/images/berlin.jpg" alt="Bode Museum on the Spree in Berlin" class="card-img"
+                            loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="place-card-content card-overlay">
+                            <span>Germany</span>
+                            <h3>Berlin</h3>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=london" class="place-card" data-category="uk" data-place="london">
+                        <img src="assets/images/london.jpg" alt="Tower Bridge and the Thames at dusk in London"
+                            class="card-img" loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="place-card-content card-overlay">
+                            <span>United Kingdom</span>
+                            <h3>London</h3>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=tokyo" class="place-card" data-category="japan" data-place="tokyo">
+                        <img src="assets/images/tokyo.jpg" alt="Tokyo city streets" class="card-img" loading="lazy"
+                            decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="place-card-content card-overlay">
+                            <span>Japan</span>
+                            <h3>Tokyo</h3>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=wuhan" class="place-card" data-category="china" data-place="wuhan">
+                        <img src="assets/images/wuhan.jpg" alt="Wuhan skyline" class="card-img" loading="lazy"
+                            decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="place-card-content card-overlay">
+                            <span>China</span>
+                            <h3>Wuhan</h3>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=kashmir" class="place-card" data-category="india"
+                        data-place="kashmir">
+                        <img src="assets/images/kashmir.jpg" alt="Wooden house beneath pine-covered mountains in Kashmir"
+                            class="card-img" loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="place-card-content card-overlay">
+                            <span>India</span>
+                            <h3>Kashmir</h3>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=manali" class="place-card" data-category="india"
+                        data-place="manali">
+                        <img src="assets/images/manali.jpg" alt="Manali town in a Himalayan valley" class="card-img"
+                            loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="place-card-content card-overlay">
+                            <span>India</span>
+                            <h3>Manali</h3>
+                        </div>
+                    </a>
+
+                    <a href="destination.html?place=ooty" class="place-card" data-category="india" data-place="ooty">
+                        <img src="assets/images/ooty.jpg" alt="Misty Nilgiri hills and tea estates in Ooty"
+                            class="card-img" loading="lazy" decoding="async">
+                        <span class="card-arrow" aria-hidden="true"><i class="ri-arrow-right-up-line"></i></span>
+                        <div class="place-card-content card-overlay">
+                            <span>India</span>
+                            <h3>Ooty</h3>
+                        </div>
+                    </a>
+
+                </div>
+
+                <div class="no-results-message" id="no-results-message" hidden>
+                    <i class="ri-search-eye-line" aria-hidden="true"></i>
+                    <h3>No Places Found</h3>
+                    <p>Sorry, we couldn't find any places matching your search or filter. Try a different one!</p>
+                </div>
+
+                <div class="section-actions places-view-more">
+                    <button type="button" class="btn" id="view-more-btn" aria-controls="places-grid">View More</button>
+                </div>
+
+            </div>
+        </section>
+        <!-- ======== PLACES SECTION [END] ======== -->
+
+        <!-- ======== TESTIMONIAL SECTION [START] ======== -->
+        <section class="section testimonial-section" id="testimonials">
+            <div class="container">
+
+                <div class="section-header testimonial-header">
+                    <h2 class="section-title">WHAT OUR TRAVELERS ARE SAYING</h2>
+                    <p class="section-text">Discover the experiences and stories from those who have journeyed with us.
+                        Hear firsthand how we've helped make their trips unforgettable, from seamless planning to
+                        unforgettable adventures.</p>
+                </div>
+
+                <figure class="testimonial-content">
+
+                    <div class="testimonial-image-container">
+                        <img src="assets/images/testimonial-place-tokyo.jpg" alt="Tokyo Skytree above a busy street"
+                            class="testimonial-place-img" loading="lazy" decoding="async">
+                        <img src="assets/images/client-adom.jpg" alt="Portrait of Adom Shafi"
+                            class="testimonial-profile-img" loading="lazy" decoding="async">
+                    </div>
+
+                    <div class="testimonial-review">
+                        <blockquote class="review-text">
+                            <p>"Tripzo made my trip planning simple and stress-free. Great deals, easy booking, and
+                                excellent support. Highly recommend!"</p>
+                        </blockquote>
+
+                        <figcaption class="client-info">
+                            <h3 class="client-name">ADOM SHAFI</h3>
+                            <span class="client-location">Tokyo Traveler</span>
+                        </figcaption>
+
+                        <div class="testimonial-stars" role="img" aria-label="Rated 5 out of 5">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+
+                </figure>
+
+                <div class="section-actions testimonial-button-container">
+                    <a href="#contact" class="btn">WRITE YOURS</a>
+                </div>
+
+            </div>
+        </section>
+        <!-- ======== TESTIMONIAL SECTION [END] ======== -->
+
+        <!-- ======== FAQ SECTION START ======== -->
+        <section class="section faq-section" id="faq">
+            <div class="container">
+
+                <div class="section-header faq-header">
+                    <h2 class="section-title">FREQUENTLY ASKED QUESTIONS</h2>
+                    <p class="section-text">Got questions? We've got answers. If you don't find what you're looking
+                        for, feel free to contact us directly. We're here to help make your journey smooth.</p>
+                </div>
+
+                <div class="faq-accordion">
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1"
+                            id="faq-question-1">
+                            <span>How do I book a trip?</span>
+                            <span class="faq-icon-wrapper" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+                            <div class="faq-answer-content">
+                                <p>Booking a trip with Tripzo is easy! Simply browse our destinations, select your
+                                    desired package, and follow the on-screen instructions to customize and confirm your
+                                    booking. You can also contact our support team for personal assistance.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2"
+                            id="faq-question-2">
+                            <span>What payment methods do you accept?</span>
+                            <span class="faq-icon-wrapper" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+                            <div class="faq-answer-content">
+                                <p>We accept all major credit cards (Visa, MasterCard, American Express), debit cards,
+                                    net banking, and popular UPI payment methods for a seamless and secure
+                                    transaction.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3"
+                            id="faq-question-3">
+                            <span>Can I cancel or change my booking?</span>
+                            <span class="faq-icon-wrapper" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3">
+                            <div class="faq-answer-content">
+                                <p>Yes, cancellations and modifications are possible, but they are subject to our
+                                    cancellation policy and the terms &amp; conditions of our partners (airlines,
+                                    hotels). Please review the policy for your specific booking or contact us for
+                                    help.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4"
+                            id="faq-question-4">
+                            <span>Do you offer travel insurance?</span>
+                            <span class="faq-icon-wrapper" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4">
+                            <div class="faq-answer-content">
+                                <p>We highly recommend purchasing travel insurance for peace of mind. While we don't
+                                    sell it directly, we have partnerships with leading insurance providers and can
+                                    guide you in selecting the right plan for your trip.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ======== FAQ SECTION [END] ======== -->
+
+        <!-- ======== APP INSTALL SECTIUON [START] ======== -->
+        <section class="section app-download-section" id="app">
+            <div class="container">
+
+                <div class="section-header app-download-header">
+                    <h2 class="section-title">DOWNLOAD OUR MOBILE APP</h2>
+                    <p class="section-text">Get exclusive deals, manage your bookings on the go, and access your travel
+                        plans anytime, anywhere. Your perfect trip is just a tap away.</p>
+                </div>
+
+                <div class="app-buttons-container">
+                    <a href="#" class="store-btn app-store-btn">
+                        <i class="ri-apple-fill" aria-hidden="true"></i>
+                        <span>
+                            Download on the
+                            <strong>App Store</strong>
+                        </span>
+                    </a>
+                    <a href="#" class="store-btn google-play-btn">
+                        <i class="ri-google-play-fill" aria-hidden="true"></i>
+                        <span>
+                            GET IT ON
+                            <strong>Google Play</strong>
+                        </span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+        <!-- ======== APP INSTALL SECTIUON [END] ======== -->
+
+        <!-- ======== FOOTER SECTION [START] ======== -->
+        <footer class="footer-section" id="contact">
+            <div class="container">
+
+                <div class="footer-top">
+
+                    <div class="footer-col footer-col-logo">
+                        <a class="footer-logo" href="index.html">Tripzo</a>
+                        <p>Your journey begins here. Discover and book amazing travel experiences and make your dream a
+                            reality.</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#">Features</a></li>
+                            <li><a href="#">News</a></li>
+                            <li><a href="#">Plans</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">Why Tripzo?</a></li>
+                            <li><a href="#">Partner With Us</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Account</a></li>
+                            <li><a href="#">Support Center</a></li>
+                            <li><a href="#">Feedback</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-col-newsletter">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                        <form class="newsletter-form" novalidate>
+                            <label for="newsletter-email" class="visually-hidden">Email address</label>
+                            <input type="email" id="newsletter-email" placeholder="Enter your email..." required
+                                autocomplete="email">
+                            <button type="submit" aria-label="Subscribe">
+                                <i class="ri-send-plane-fill"></i>
+                            </button>
+                        </form>
+                        <p class="newsletter-status" role="status" aria-live="polite"></p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="footer-bottom-content">
+                        <p class="copyright-text">&copy; <span data-year>2025</span> Tripzo. All rights reserved.</p>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+        <!-- ======== FOOTER SECTION [END] ======== -->
+    </main>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tripzo - Loading Destination...</title>
+    <meta name="description"
+        content="Discover and book amazing tours, travel packages, and destinations with Tripzo. Your perfect journey awaits.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body class="page-destination">
+
+    <nav class="navbar navbar-scrolled navbar-static" aria-label="Main navigation">
+        <div class="container nav-container">
+            <a class="nav-logo" href="index.html">Tripzo</a>
+
+            <ul class="nav-menu-desktop">
+                <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="index.html#places" class="nav-link">Places</a></li>
+                <li class="nav-item"><a href="index.html#about" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="index.html#faq" class="nav-link">FAQ</a></li>
+                <li class="nav-item"><a href="index.html#app" class="nav-link">Mobile App</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button cta-button">Contact Us</a>
+
+            <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="nav-backdrop" hidden></div>
+    <div class="nav-menu-mobile" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
+        <button class="close-menu-icon" type="button" aria-label="Close menu">
+            <i class="ri-close-line"></i>
+        </button>
+        <ul>
+            <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="index.html#places" class="nav-link">Places</a></li>
+            <li class="nav-item"><a href="index.html#about" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="index.html#faq" class="nav-link">FAQ</a></li>
+            <li class="nav-item"><a href="index.html#app" class="nav-link">Mobile App</a></li>
+        </ul>
+        <a href="#contact" class="nav-button cta-button nav-link">Contact Us</a>
+    </div>
+
+    <main id="main-content">
+        <section class="destination-section">
+            <div class="container">
+
+                <div class="section-header destination-header">
+                    <a href="index.html#places" class="back-link"><i class="ri-arrow-left-line" aria-hidden="true"></i>
+                        All places</a>
+                    <h1 id="destination-title">Loading...</h1>
+                    <p class="section-text">Explore the stunning beauty of this destination through our gallery.</p>
+                </div>
+
+                <div class="masonry-grid" id="masonry-grid" aria-live="polite"></div>
+
+                <div class="status-message" id="loading-message">
+                    <p>Loading images...</p>
+                </div>
+
+                <div class="status-message" id="error-message" hidden>
+                    <h2>Oops! Destination not found.</h2>
+                    <p>We couldn't find the place you're looking for. Maybe try another one?</p>
+                    <a class="btn" href="index.html#places">Back to Home</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-section" id="contact">
+        <div class="container">
+
+            <div class="footer-top">
+
+                <div class="footer-col footer-col-logo">
+                    <a class="footer-logo" href="index.html">Tripzo</a>
+                    <p>Your journey begins here. Discover and book amazing travel experiences and make your dream a
+                        reality.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Plans</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html#about">Why Tripzo?</a></li>
+                        <li><a href="#">Partner With Us</a></li>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Support Center</a></li>
+                        <li><a href="#">Feedback</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-col-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form class="newsletter-form" novalidate>
+                        <label for="newsletter-email" class="visually-hidden">Email address</label>
+                        <input type="email" id="newsletter-email" placeholder="Enter your email..." required
+                            autocomplete="email">
+                        <button type="submit" aria-label="Subscribe">
+                            <i class="ri-send-plane-fill"></i>
+                        </button>
+                    </form>
+                    <p class="newsletter-status" role="status" aria-live="polite"></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright-text">&copy; <span data-year>2025</span> Tripzo. All rights reserved.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/destination.js" defer></script>
+</body>
+
+</html>
